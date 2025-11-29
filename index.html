@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Somay Bhateja — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">Somay Bhateja</div>
+      <nav class="main-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="cta">Download CV</button>
+    </div>
+  </header>
+
+ 
+  <section id="home" class="hero">
+    <div class="container hero-inner">
+
+      <div class="hero-text">
+        <h1>Hi — I'm <span class="name">Somay Bhateja</span></h1>
+        <p class="lead">
+          A <span class="animated-title">Student</span> learning web development. I enjoy building clean, responsive websites.
+        </p>
+        <p>
+          I use HTML, CSS (Flexbox & Grid), media queries, and animations. I love creating simple, modern UI designs.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn" href="#projects">View Projects</a>
+          <a class="btn btn-outline" href="#contact">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d" alt="Somay profile picture" />
+      </div>
+
+    </div>
+  </section>
+
+
+  <section id="about" class="about">
+    <div class="container">
+      <h2>About Me</h2>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm a student learning web development. This portfolio is part of my Lab 3 assignment, where I used Flexbox, Grid, media queries and animations.
+          </p>
+          <ul>
+            <li>Learning HTML & CSS</li>
+            <li>Building responsive layouts</li>
+            <li>Working with animations & transitions</li>
+          </ul>
+        </div>
+
+        <div class="about-stats">
+          <div class="stat">
+            <div class="stat-number">2</div>
+            <div class="stat-label">Projects</div>
+          </div>
+
+          <div class="stat">
+            <div class="stat-number">—</div>
+            <div class="stat-label">Experience</div>
+          </div>
+
+          <div class="stat">
+            <div class="stat-number">Learning</div>
+            <div class="stat-label">Everyday</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+ 
+  <section id="skills" class="skills">
+    <div class="container">
+      <h2>Skills</h2>
+
+      <div class="skills-grid">
+        <div class="skill-card">HTML</div>
+        <div class="skill-card">CSS (Flexbox)</div>
+        <div class="skill-card">CSS Grid</div>
+        <div class="skill-card">Responsive Design</div>
+        <div class="skill-card">Animations</div>
+        <div class="skill-card">Basic JavaScript</div>
+      </div>
+
+    </div>
+  </section>
+
+ 
+  <section id="projects" class="projects">
+    <div class="container">
+      <h2>Projects</h2>
+
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1551033406-611cf9a28f67" alt="Project 1 image" />
+          <div class="project-info">
+            <h3>Project One</h3>
+            <p>Small description of the project — what it does and what I learned.</p>
+            <a href="#" class="project-link">View</a>
+          </div>
+        </article>
+
+       
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" alt="Project 2 image" />
+          <div class="project-info">
+            <h3>Project Two</h3>
+            <p>Short description and technologies used.</p>
+            <a href="#" class="project-link">View</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+ 
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>Contact</h2>
+
+      <div class="contact-grid">
+
+        <form class="contact-form">
+          <label>
+            Name
+            <input type="text" placeholder="Your name" required />
+          </label>
+
+          <label>
+            Email
+            <input type="email" placeholder="Your email" required />
+          </label>
+
+          <label>
+            Message
+            <textarea rows="6" placeholder="Write a message" required></textarea>
+          </label>
+
+          <button class="btn" type="submit">Send Message</button>
+        </form>
+
+        <div class="contact-info">
+          <p>You can also contact me at:</p>
+          <p class="small">
+            <a href="mailto:somaybhateja04@gmail.com">somaybhateja04@gmail.com</a>
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Somay Bhateja. All rights reserved.</p>
+
+      <nav class="footer-nav">
+        <a href="#home">Top</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
